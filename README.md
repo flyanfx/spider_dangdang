@@ -1,0 +1,2 @@
+# spider_dangdang
+本项目通过scracy框架对当当网青春文学页面进行一百页图片的爬取
